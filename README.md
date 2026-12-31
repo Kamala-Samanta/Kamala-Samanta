@@ -53,7 +53,7 @@ Here are some of my favorite creations:
 ### 🔗 Let's Connect
 
 - [LinkedIn](https://www.linkedin.com/in/kamala-samanta)  
-- [Portfolio (coming soon)](https://github.com/Kamala-Samanta)
+- [Portfolio]([https://github.com/Kamala-Samanta](https://portfolio-ten-alpha-55.vercel.app/))
 
 ---
 
